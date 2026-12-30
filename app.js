@@ -1,4 +1,3 @@
-
 function buscar(){
 let exercicio = (document.getElementById("exercicio").value.trim());
 console.log("exercício pesquisado:" , exercicio);
@@ -12,8 +11,13 @@ console.log("exercício pesquisado:" , exercicio);
 buscarexercicio(exercicio);
 }
 
-async function buscarexercicio() {
-    let resposta = await fetch ("https://oss.exercisedb.dev/api/v1/exercises/search?search=bench%20press");
+async function buscarexercicio(exercicio) {
+    let resposta = await fetch (`https://oss.exercisedb.dev/api/v1/exercises/search?search=${encodeURIComponent(exercicio)}`);
     let dados = await resposta.json();
     console.log("dados:" , dados);
+}
+
+function exibirMensagem(texto){
+    let campo = document.querySelector('#resultado');
+    campo.innerHTML = texto;
 }
