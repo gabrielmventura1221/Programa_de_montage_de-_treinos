@@ -11,12 +11,13 @@
 
 <h1 class="h1 mt-5 text-center d-flex flex-column align-items-center gap-3">Programa de montagem de treino</h1>
 
-<h2 class="container-fluid d-flex flex-column align-items-center gap-3">
+<div class="container-fluid d-flex flex-column align-items-center gap-3">
     <form>
         <fieldset>
-            <input class="" id="exercicioPesquisado" type="text" placeholder="Nome do exercício...">
-            <button type="button" class="btn btn-primary" onclick="buscarexercício()">Buscar</button>
-
+            <input class="" id="exercicio" type="text" placeholder="Nome do exercício...">
+            <button type="button" class="btn btn-primary" onclick="buscar()">Buscar</button>
+            <ul id="listaDeExercicios"></ul>
+            <p id="resultado"></p>
 
 
 
@@ -25,7 +26,7 @@
 
 
     </form>
-</h2>
+</div>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script> 
 <script src="app.js"></script>
